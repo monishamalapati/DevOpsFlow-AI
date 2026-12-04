@@ -1,7 +1,7 @@
 
 # DevOpsFlow AI
 
-AI-Powered CI/CD Monitoring and Failure Management.
+AI-Powered CI/CD Monitoring and Failure Management using N8N.
 
 ## Project Overview
 

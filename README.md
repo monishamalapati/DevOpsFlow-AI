@@ -2,7 +2,7 @@
 # DevOpsFlow AI
 
 AI-Powered CI/CD Monitoring and Failure Management.
-## System Monitoring
+
 ## Project Overview
 
 DevOpsFlow AI is an intelligent DevOps automation

@@ -1,7 +1,7 @@
 
 # DevOpsFlow AI
 
- CI/CD Monitoring and Failure Management .
+AI Powered CI/CD Monitoring and Failure Management .
 
 ## Project Overview
 
